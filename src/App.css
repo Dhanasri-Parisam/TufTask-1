@@ -2288,6 +2288,14 @@
   align-items: center;
   justify-content: flex-end;
   gap: 0.45rem;
+  margin-top: 0.25rem;
+}
+
+.notes-header-actions .edit-note-button,
+.notes-header-actions .add-note-button {
+  min-height: 2rem;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.8rem;
 }
 
 .sidebar-panel__eyebrow {
@@ -2304,13 +2312,22 @@
   align-items: center;
   justify-content: center;
   min-height: 2.5rem;
-  padding: 0.55rem 1rem;
+  padding: 0.55rem 1.1rem;
   border: 1px solid rgba(216, 183, 154, 0.9);
   border-radius: 999px;
-  background: rgba(255, 251, 246, 0.95);
+  background: linear-gradient(180deg, rgba(255, 251, 246, 0.98), rgba(252, 247, 241, 0.95));
   color: #8b7262;
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.edit-note-button:hover,
+.add-note-button:hover {
+  background: linear-gradient(180deg, rgba(255, 251, 246, 1), rgba(252, 247, 241, 0.98));
+  border-color: rgba(212, 165, 116, 0.6);
+  transform: translateY(-1px);
 }
 
 .plan-empty-state {
@@ -4551,6 +4568,19 @@
   .notes-streak-day {
     min-height: 1.1rem;
     font-size: 0.55rem;
+  }
+
+  .edit-note-button,
+  .add-note-button {
+    min-height: 2.2rem;
+    padding: 0.45rem 0.85rem;
+    font-size: 0.8rem;
+  }
+
+  .note-actions {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
   }
 }
 
