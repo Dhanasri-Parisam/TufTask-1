@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --page-bg: #f7ebdc;
+  --page-bg-deep: #eed7bf;
+  --panel: rgba(255, 252, 247, 0.9);
+  --text: #3e2b20;
+  --muted: #8d7466;
+  --border-strong: #d96f27;
+  --accent: #ff7a12;
+  --green-soft: #f4dcc0;
+  --green-ink: #7a5840;
+  --mint: #d89c59;
+  --sky: #4b7ff3;
+  --shadow-card: 0 2rem 4rem rgba(161, 119, 78, 0.18);
+  --font-body: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  --font-display: 'Fraunces', Georgia, serif;
+  font-family: var(--font-body);
+  color: var(--text);
+  background:
+    radial-gradient(circle at top, #fff8ef 0%, var(--page-bg) 34%, var(--page-bg-deep) 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top, #fff8ef 0%, var(--page-bg) 34%, var(--page-bg-deep) 100%);
+  color: var(--text);
+}
+
+body,
+button,
+input,
+textarea {
+  font-family: var(--font-body);
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100svh;
+}
